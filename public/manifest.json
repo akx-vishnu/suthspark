@@ -1,0 +1,16 @@
+{
+  "name": "SuthSpark",
+  "short_name": "SuthSpark",
+  "description": "Find your spark, right where you work.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8F3",
+  "theme_color": "#FF4D6D",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
